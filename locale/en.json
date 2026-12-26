@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Usage price",
+    "description": "Shows an estimated CNY price after the completed Turn usage and the composer's session usage. Each request is priced with DeepSeek official peak/off-peak rates and historical price changes. Unsupported routes show —; estimates are not an official bill."
+  }
+}
