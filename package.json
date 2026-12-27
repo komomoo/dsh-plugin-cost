@@ -1,15 +1,12 @@
 {
   "name": "dsh-plugin-cost",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Shows estimated CNY prices after DeepSeek usage in Chat turns and the composer.",
   "type": "module",
   "license": "MIT",
   "scripts": {
     "test": "node --test"
-  },
-  "engines": {
-    "dsh": "^0.3.0-rc.5"
   },
   "exports": {
     ".": "./index.js",

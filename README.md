@@ -30,7 +30,7 @@
 
 ## 兼容性
 
-面向 DSH `0.3.0-rc.5`。内置操作栏在“用量”后没有独立 slot，因此每轮价格使用
+不声明 `engines.dsh`，任何 DSH 版本都允许加载。内置操作栏在“用量”后没有独立 slot，因此每轮价格使用
 `conversation.chat.turnTail` 中的隐藏锚点，并以 `createPortal` 把读数插入同一
 `[data-turn-tail]` 内的用量触发器之后。这个定位依赖内置操作栏的
 `aria-haspopup="dialog"` 和 `data-turn-tail` 标记；升级 DSH 后应回归验证此处。
